@@ -1,6 +1,6 @@
-# Flask JWT Authentication Demo
+# Flask JWT Authentication Demo 
 
-Proyek ini merupakan implementasi sederhana autentikasi menggunakan JSON Web Token (JWT) pada Flask. User dapat melakukan login untuk mendapatkan token JWT, kemudian menggunakan token tersebut untuk mengakses endpoint yang dilindungi.
+Implementasi sederhana autentikasi menggunakan JSON Web Token (JWT) pada Flask. User dapat melakukan login untuk mendapatkan token JWT, kemudian menggunakan token tersebut untuk mengakses endpoint yang dilindungi.
 
 ## Fitur
 
